@@ -4,7 +4,7 @@ Welcome to the API-Sandbox.xcworkspace wiki!
 
 ## Table of Contents
   * [App Design](#app-design)
-    *This app is designed to help people manage how they keep their items so that they can easily remember where it was kept.)
+    *This app is designed to help people manage how they keep their items so that they can easily remember where it was kept.
     *This app can be used by everybody that keep stuffs in their house, storage/garage or trunk of their car.Ranging from age 7+. They can use the app whenever they need to be reminded of where an item was kept)
     * My uncle buys a lot of stuffs from the store when they are on sales,he keeps them at the house so that he can use them whenever he need arise. Whenever the time to use the items come, he usually forget where he kept them and then the search will begin. At the end, we might not find the item and he might end up buying a new one. If he had this app,      just a click of few buttons will remind and show him exactly where the item is. That will save him and other people time and energy.
   * [Technical](#technical)
